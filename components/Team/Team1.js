@@ -157,7 +157,7 @@ const teamMembers = [
     name: 'Garima KC',
     position: 'General Member',
     image: '/assets/garimaKC.jpg',
-    batch: 'Batch: 081 BCT',
+    batch: 'Batch: 080 BEI',
     phone: 'Ph.: 9846451668',
     social: '',
     email: 'email: garimakc425@gmail.com',
